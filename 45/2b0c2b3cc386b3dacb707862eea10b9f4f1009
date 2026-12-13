@@ -1,0 +1,21 @@
+index.html
+  s_66e43115df2717::t_da3fe674319cfa 9
+privacy/index.html
+  s_66e43115df2717::t_ee58a8313c1100 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "452b0c2b3cc386b3dacb707862eea10b9f4f1009",
+  "prompts": {},
+  "sessions": {
+    "s_66e43115df2717": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f987ee30-26a5-406b-9b77-55301589b9d6",
+        "model": "unknown"
+      },
+      "human_author": "Alex Yakubchyk <alex.yakubchyk@coro.net>"
+    }
+  }
+}
