@@ -13,5 +13,7 @@ a { color: var(--accent); }
 .muted { color: var(--muted); font-size: 15px; }
 nav { text-align: center; margin-top: 48px; font-size: 15px; }
 nav a { margin: 0 10px; }
-.shots { display: grid; gap: 24px; margin: 40px auto; width: min(960px, calc(100vw - 32px)); position: relative; left: 50%; transform: translateX(-50%); }
-.shots img { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18); }
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 32px 0; }
+.shots a { display: block; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); }
+@media (max-width: 480px) { .shots { grid-template-columns: 1fr; } }
