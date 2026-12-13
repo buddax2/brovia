@@ -1,0 +1,21 @@
+index.html
+  s_66e43115df2717::t_6cca929d0cafab 22-25
+style.css
+  s_66e43115df2717::t_55789b73b24be8 16-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "21eaf7397892334bbf5ddd814cd391a7b11985d4",
+  "prompts": {},
+  "sessions": {
+    "s_66e43115df2717": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f987ee30-26a5-406b-9b77-55301589b9d6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Alex Yakubchyk <alex.yakubchyk@coro.net>"
+    }
+  }
+}
